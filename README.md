@@ -253,6 +253,7 @@ Herramientas para crear material gráfico útil en la comunicación de tu comuni
 > **Relacionado**: [Comparativa de plataforma de gestión de comunidades](https://docs.google.com/spreadsheets/d/1HxELbWLW7j3EewzZuys0sm2fbLxbjr7xkHx-RY-rIuc/edit?gid=0#gid=0)
 
 * **Gestión de sesiones y ponentes (C4P y agenda)** 
+  * [Founder Meetup Kit](https://github.com/unicorn-embassy/founder-meetup-kit): Planificador de Excel y una habilidad para Claude Code y Codex para organizar encuentros de fundadores, decidir cuándo cerrar las inscripciones y preparar el horario del evento. (Open source)
   * [Frab](https://github.com/frab/frab): Sistema web para la planificación y gestión de conferencias, con gestión de propuestas, ponentes y creación de agendas. (Open source)
   * [Ticket Tailor](http://tickettailor.com/): Plataforma online para crear, gestionar y vender entradas para todo tipo de eventos. (Freemium)
   * [OpenConferenceWare](https://github.com/osbridge/openconferenceware): Aplicación web para recibir propuestas, crear agendas y gestionar contenido de conferencias. (Open source)
