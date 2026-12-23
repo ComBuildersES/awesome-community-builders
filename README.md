@@ -283,6 +283,7 @@ Herramientas para crear material gráfico útil en la comunicación de tu comuni
 
 * **Otras utilidades**: 
   * [badgeyay](https://github.com/fossasia/badgeyay): Generador de credenciales para conferencias.
+  * [Certificats Minute](https://certificats.hostpilote.com/?ref=gh-awesome-community-builders): Generador de certificados de asistencia en PDF a partir de una lista de nombres o un CSV, sin cuenta. Muestra gratuita de 10 certificados con marca de agua, lote de hasta 200 de pago. (De pago)
   * [Timezone converter spreadsheet](https://docs.google.com/spreadsheets/d/1aQN0N2ugarrlxZhq8rdFMKo6qloE9cuOecDGqD3cPfQ/edit?usp=sharing): Genera una tabla con la hora de un evento en diferentes franjas horarias (especialmente útil para eventos online).
 
 * **Venta de entradas y gestión integral de eventos**:
